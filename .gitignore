@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Model file (optional)
+model/phishing_model.pkl
+
+# VS Code settings
+.vscode/
